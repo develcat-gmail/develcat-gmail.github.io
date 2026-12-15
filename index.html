@@ -20,6 +20,7 @@ h3{margin-top:1.8em;scroll-margin-top:20px} h4{color:#444}
 ul{padding-left:1.2em} li{margin:.35em 0} li.sub{margin-left:1.2em;list-style:circle;color:#333}
 li.project{margin-top:1.4em;font-size:1.08rem;scroll-margin-top:20px}
 a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
+.proj-img{max-width:640px;width:100%;border-radius:10px;margin:10px 0;display:block}
 .video{aspect-ratio:16/9;max-width:640px;margin:10px 0} .video iframe{width:100%;height:100%;border:0;border-radius:10px}
 @media(max-width:820px){.layout{grid-template-columns:1fr} nav{position:static;max-height:none;border:1px solid #ddd;border-radius:12px;padding:12px 16px}}
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}h2{border-color:#e6edf3}li.sub{color:#c9d1d9}a{color:#58a6ff}nav a{color:#c9d1d9}nav .t2{color:#fff}nav .t4{color:#8b949e}}
@@ -56,6 +57,7 @@ a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
 <li class="sub">기술 스택: TypeScript, React, Next.js, BFF(Backend for Frontend)</li>
 <li class="sub">관련 영상: <a href="https://www.facebook.com/reel/2386907225178139/" target="_blank" rel="noopener">2026 킨더페스타 현장 스케치 - 킨더버스 첫 공개</a></li>
 <li class="project" id="p8"><strong>킨더보드</strong></li>
+<img class="proj-img" src="images/kinderboard.png" alt="킨더보드" loading="lazy">
 <li class="sub">개요: 유아교육 기관 교사용 서비스로, 관찰기록·발달평가·놀이계획 등 교사 업무를 지원하는 플랫폼</li>
 <li class="sub">역할: 시스템 설계·DB 설계·인프라 관리. 얼굴인식·분류·클러스터링으로 사진 속 아이를 자동 분류하는 기능 구현. Base44 기반 프로토타입 단계에서 제품 QA·기획·개선 제안 주도. 관찰기록·발달평가, 구독/결제, 팀/기관 관리, AI 비서·AI 재생성 UX, 놀이계획/기록 화면 관련 제품 이슈 작성·관리. 실서비스 지표(가입·구독·해지) 관리와 현장 실증(PLC 100명 규모) 운영 총괄</li>
 <li class="sub">기술 스택: React, Vite, Tailwind CSS, Base44, Gemini, TensorFlow.js, AWS</li>
@@ -67,6 +69,7 @@ a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
 <li class="sub">역할: 파일·회원·메시지 등 플랫폼 전반 담당. 시스템 설계·DB 설계·인프라 관리</li>
 <li class="sub">기술 스택: Kotlin API 마이크로서비스, Dart 앱, TypeScript/HTML 프론트엔드, Spring Cloud Config, Elasticsearch/OpenSearch, AWS</li>
 <li class="project" id="p10"><strong>큐비코 (코딩 교육 앱)</strong></li>
+<img class="proj-img" src="images/cubico.jpg" alt="큐비코" loading="lazy">
 <li class="sub">개요: 실물 코딩 모듈과 연동되는 유아 코딩 교육 앱</li>
 <li class="sub">역할: Unity 클라이언트 개발과 릴리즈 대응(Android/iOS, Android 11/12 권한·64비트·OBB 배포, 서버 전환). 백엔드 API 신규 구축과 기능 추가 기획까지 담당</li>
 <li class="sub">기술 스택: Unity, C#, BLE 실물 모듈 연동, AR, 푸시 알림 / Kotlin, Spring Boot, Spring Data JPA, MySQL</li>
@@ -80,6 +83,7 @@ a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
 <h4 id="운영-이관-복원">운영 · 이관 · 복원</h4>
 <ul>
 <li class="project" id="p12"><strong>리틀홈런 / 누리놀이 서비스 이관 총괄</strong></li>
+<img class="proj-img" src="images/littlehomerun.jpg" alt="리틀홈런" loading="lazy">
 <li class="sub">개요: 리틀홈런은 유아 스마트 홈러닝 서비스, 누리놀이는 유아교육 자료 플랫폼으로, 플랫폼 판매에 따라 타사로 이관된 서비스들</li>
 <li class="sub">역할: 개발·데이터 이관 총괄. 이관받는 쪽 개발조직과 협업해 세팅하고, 이관 완료 여부까지 검증. 리틀홈런 2022년 9월 아이스크림 에듀(아이스크림 홈런)에, 누리놀이 2022년 말 EK(키드키즈)에 이관</li>
 <li class="sub">기술 스택: Azure(리틀홈런), 데이터 이관·인프라 세팅</li>
@@ -90,6 +94,7 @@ a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
 <li class="sub">기술 스택: Android, XR(AR/VR) 콘텐츠</li>
 <li class="sub">관련 기사: <a href="https://mid.home-learn.co.kr/news/magazine/1285?page=8" target="_blank" rel="noopener">아이스크림에듀, ‘XR스쿨’ 오픈! (에듀테크 아시아 2019 동상 언급) - 홈런 매거진</a></li>
 <li class="project" id="p14"><strong>원앤집 (유치원·어린이집 교사 익명 커뮤니티/기관 리뷰 앱) 운영·유지보수 (2022년 4월경부터, 2023년 2월 서비스 종료)</strong></li>
+<img class="proj-img" src="images/oneandzip.jpg" alt="원앤집" loading="lazy">
 <li class="sub">개요: 교사들이 익명으로 기관 리뷰와 커뮤니티 글을 남기는 앱</li>
 <li class="sub">역할: 서비스 운영·유지보수와 종료까지 담당. 익명성 보장 설계: 원장 측 고소 케이스가 반복되는 환경에서 사용자를 특정할 수 없도록 개인정보를 이중·삼중으로 암호화하고, 내부 식별 데이터를 제공해도 사용자를 특정할 수 없게 처리</li>
 <li class="sub">기술 스택: 개인정보 암호화·익명화 설계</li>
@@ -129,6 +134,7 @@ a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
 <h4 id="대표-프로젝트">대표 프로젝트</h4>
 <ul>
 <li class="project" id="p20"><strong>현대카드 JOKER (2016~2017)</strong></li>
+<img class="proj-img" src="images/joker.jpg" alt="현대카드 JOKER" loading="lazy">
 <li class="sub">개요: 포켓몬고 열풍 시기에 현대카드가 선보인 위치 기반 AR 마케팅 게임 앱. 전국 제휴 매장 근처에서 조커 캐릭터를 잡으면 쿠폰·M포인트를 받는 구조로, 게임과 실제 소비 혜택을 연결한 대형 프로모션 플랫폼</li>
 <li class="sub">역할: 마케팅 앱 클라이언트 90% 이상 구현, 내부 쿠폰관리 앱 100% 구현. 단순 클라이언트 개발이 아니라 기획·이펙트·애니메이션까지 직접 구현</li>
 <li class="sub">기술 스택: Unity, AR, 위치기반서비스(LBS)</li>
@@ -137,6 +143,7 @@ a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
 <li class="sub">영상: <a href="https://youtu.be/VsoA9yDj_Ss" target="_blank" rel="noopener">https://youtu.be/VsoA9yDj_Ss</a><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VsoA9yDj_Ss" loading="lazy" allowfullscreen title="video"></iframe></div></li>
 <li class="sub">관련 기사: <a href="https://www.edaily.co.kr/News/Read?newsId=03630966615863320&amp;mediaCodeNo=257" target="_blank" rel="noopener">현대카드 조커로 전통시장에서 혜택 볼 수 있다 - 이데일리</a></li>
 <li class="project" id="p21"><strong>eMart 쥬라기월드 (2017.08~10, 팀장)</strong></li>
+<img class="proj-img" src="images/jurassic.jpg" alt="eMart 쥬라기월드" loading="lazy">
 <li class="sub">개요: 이마트 앱과 전국 매장을 연계한 &#x27;블록버스터급&#x27; AR 게임. 매장 곳곳의 공룡 마커를 AR 카메라로 획득하고 배틀하는 구조로, 2030 고객 공략을 위한 대형 매장 연계 프로모션</li>
 <li class="sub">역할: 팀장, 기존 앱 소스와 신규 프로젝트 병합</li>
 <li class="sub">기술 스택: Unity, AR 마커 인식, 색칠 카드 인식</li>
@@ -144,6 +151,7 @@ a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
 <li class="sub">관련 기사: <a href="https://www.edaily.co.kr/News/Read?newsId=01308726616091936&amp;mediaCodeNo=257" target="_blank" rel="noopener">“젊은 고객 잡아라”···이마트, AR게임 ‘쥬라기 월드’ 선봬 - 이데일리</a></li>
 <li class="sub">관련 링크: <a href="https://blog.naver.com/7862978/221117503430" target="_blank" rel="noopener">https://blog.naver.com/7862978/221117503430</a></li>
 <li class="project" id="p22"><strong>열하일기 / Undead Asylum (모바일 RPG, 6개월, 1인)</strong></li>
+<img class="proj-img" src="images/yeolha.jpg" alt="열하일기" loading="lazy">
 <li class="sub">개요: 소울라이크 모바일 RPG</li>
 <li class="sub">역할: 기획·클라이언트·서버 구현, 이펙트 제작과 애니메이션을 직접 넣거나 가이드까지 담당. 2017 Gamescom·ChinaJoy·Tokyo Game Show 참가</li>
 <li class="sub">기술 스택: Unity, AWS, Photon BOLT</li>
@@ -169,6 +177,7 @@ a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
 <h4 id="시뮬레이터-키오스크-기타">시뮬레이터 · 키오스크 · 기타</h4>
 <ul>
 <li class="project" id="p26"><strong>분당 차병원 뇌혈관 시뮬레이터 BVPF (2017~2018, 팀장)</strong></li>
+<img class="proj-img" src="images/bvpf.jpg" alt="분당 차병원" loading="lazy">
 <li class="sub">개요: 뇌혈관 조영술 데이터를 3D로 가공해 3D 프린터 출력 데이터를 생산하는 시뮬레이터</li>
 <li class="sub">역할: 팀장</li>
 <li class="sub">기술 스택: Unity, STL</li>
@@ -215,6 +224,7 @@ a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
 <ul>
 <li>성공회대학교 컴퓨터공학과</li>
 <li class="project" id="p39"><strong>졸업프로젝트 Following Cam (2015.03~06, 팀장)</strong></li>
+<img class="proj-img" src="images/followingcam.jpg" alt="졸업프로젝트 Following Cam" loading="lazy">
 <li class="sub">개요: 대상 추적 촬영 앱+장치, 성공회대 제6회 IT 경진대회 대상</li>
 <li class="sub">역할: 클라이언트 90%, 하드웨어 설계·제작 100%</li>
 <li class="sub">기술 스택: Java, Arduino, C++, Bluetooth</li>
